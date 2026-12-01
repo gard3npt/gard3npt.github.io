@@ -6,7 +6,7 @@
 <title>Política de Privacidade · gard3npt</title>
 <meta name="description" content="Política de privacidade de gard3npt: dados, cookies, publicidade Google AdSense e os teus direitos (RGPD).">
 <link rel="canonical" href="https://gard3npt.github.io/privacidade.html">
-<link rel="icon" href="https://gard3npt.github.io/agajota/favicon2.png">
+<link rel="icon" href="https://gard3npt.github.io/agajota/icons/favicon2.png">
 <style>
 :root{--bg:#f8fafc;--card:#fff;--tx:#0f172a;--mut:#475569;--bd:#e2e8f0;--ac:#2563eb;--hero:linear-gradient(135deg,#dbeafe,#ede9fe)}
 @media (prefers-color-scheme:dark){:root{--bg:#0b1120;--card:#111a2e;--tx:#f1f5f9;--mut:#94a3b8;--bd:#1e293b;--ac:#60a5fa;--hero:linear-gradient(135deg,#172554,#2e1065)}}
@@ -101,6 +101,78 @@ footer p{font-size:.9rem}
 .upd.on{opacity:1;visibility:visible}
 </style>
 <style>.doc h2{margin:34px 0 10px;font-size:1.2rem}.doc ul{margin:0 0 12px;padding-left:22px;color:var(--mut)}.doc li{margin-bottom:6px}.doc .meta{font-size:.9rem}.doc{padding:36px 20px 0}.doc h1{font-size:1.8rem}footer .copy{margin-top:0;border-top:0;padding-top:0}footer .fl a{margin:0 8px}</style>
+<style>
+/* ---- Visual moderno ---- */
+:root{--bg:#f6f7fb;--bd:#e2e6f0;--ac:#4f46e5;--mut:#52607a;--g:linear-gradient(135deg,#3b82f6,#8b5cf6,#ec4899);--sh:0 1px 2px rgba(15,23,42,.05),0 10px 30px rgba(15,23,42,.07)}
+@media (prefers-color-scheme:dark){:root{--bg:#070b17;--card:#0e1528;--tx:#eef1fa;--mut:#9aa6c4;--bd:#1d2745;--ac:#93a5ff;--sh:0 1px 2px rgba(0,0,0,.3),0 12px 32px rgba(0,0,0,.4)}}
+body{-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px}
+nav{background:color-mix(in srgb,var(--bg) 80%,transparent);-webkit-backdrop-filter:saturate(1.5) blur(14px);backdrop-filter:saturate(1.5) blur(14px);border-bottom-color:color-mix(in srgb,var(--bd) 70%,transparent)}
+nav .wrap{height:66px}
+nav .links{gap:4px}
+nav .links a{padding:6px 13px;border-radius:999px;font-weight:500;transition:background .15s,color .15s}
+nav .links a:hover{background:color-mix(in srgb,var(--ac) 12%,transparent)}
+.hero{position:relative;overflow:hidden;background:var(--bg);border-bottom:0}
+.hero::before{content:"";position:absolute;inset:-20% -10% -10%;background:radial-gradient(38% 55% at 14% 25%,rgba(59,130,246,.42),transparent 70%),radial-gradient(34% 50% at 88% 12%,rgba(236,72,153,.30),transparent 70%),radial-gradient(42% 55% at 62% 95%,rgba(139,92,246,.38),transparent 70%);filter:blur(30px);opacity:.75;animation:aur 22s ease-in-out infinite alternate}
+@keyframes aur{to{transform:translate3d(-3%,4%,0) scale(1.08)}}
+.hero .wrap{position:relative;padding:92px 20px 84px}
+h1{max-width:15ch;margin:0 0 20px;font-size:clamp(2.4rem,6.5vw,4.4rem);line-height:1.04;letter-spacing:-.035em;font-weight:800;text-wrap:balance}
+.hero p{max-width:540px;font-size:1.15rem}
+.hbtns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.ghost{display:inline-block;padding:13px 28px;border:1px solid var(--bd);border-radius:999px;background:var(--card);color:var(--tx);font-weight:600;text-decoration:none;transition:border-color .15s,transform .15s}
+.ghost:hover{border-color:var(--ac);transform:translateY(-2px)}
+h2{margin:72px 0 22px;font-size:1.7rem;letter-spacing:-.02em}
+#sites{margin-top:56px}
+.grid{gap:16px}
+.card{position:relative;overflow:hidden;isolation:isolate;gap:8px;padding:24px;border-radius:22px;box-shadow:var(--sh)}
+.card::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .25s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--ac) 20%,transparent),transparent 65%)}
+.card:hover::before,.card:focus-visible::before{opacity:1}
+.card:hover,.card:focus-visible{transform:translateY(-3px)}
+.card .top{gap:14px;margin-bottom:6px}
+.card img{width:48px;height:48px;padding:7px;border-radius:14px;background:var(--bg);border:1px solid var(--bd)}
+.card b{font-size:1.2rem;letter-spacing:-.01em}
+.card span{line-height:1.55}
+.card em{display:flex;align-items:center;gap:8px;padding-top:14px}
+.card em span{color:inherit;font-size:inherit}
+.card em svg{transition:transform .2s}
+.card:hover em svg{transform:translateX(4px)}
+.tag{margin-left:6px;padding:2px 10px;border-radius:999px;background:color-mix(in srgb,var(--ac) 14%,transparent);color:var(--ac);font-size:.72rem;font-weight:700;vertical-align:middle}
+.card.feat{grid-column:1/-1;padding:32px;border:1.5px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,var(--g) border-box}
+.card.feat:hover{border-color:transparent}
+.card.feat img{width:58px;height:58px}
+.card.feat b{font-size:1.55rem}
+.card.feat>span{max-width:62ch;font-size:1.02rem}
+.cols{display:grid;gap:16px}
+@media(min-width:760px){.cols{grid-template-columns:1fr 1fr}.cols.c3{grid-template-columns:repeat(3,1fr)}.box.wide{grid-column:1/-1}}
+.box{margin:0;padding:24px;border-radius:20px;box-shadow:var(--sh)}
+.box h3{margin-bottom:8px;font-size:1.05rem}
+.cta{margin-top:80px}
+.ctabox{position:relative;overflow:hidden;padding:64px 28px 36px;border:0;border-radius:28px;background:linear-gradient(135deg,#1e3a8a,#5b21b6 55%,#9d174d);color:#fff}
+.ctabox::before{content:"";position:absolute;inset:auto -10% -70% 35%;height:100%;background:radial-gradient(closest-side,rgba(236,72,153,.45),transparent);pointer-events:none}
+.ctabox>*{position:relative}
+@media(min-width:860px){.cta h2{white-space:normal}}
+.cta h2{color:#fff;font-size:clamp(1.6rem,3.5vw,2.3rem);letter-spacing:-.025em}
+.cta p{color:rgba(255,255,255,.82)}
+.cta p a{color:#fff}
+.ctabox .mail{background:#fff;color:#3b1d8f;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.cta .redes{border-top-color:rgba(255,255,255,.25)}
+.cta .redes a{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);color:#fff}
+.cta .redes a:hover{background:#fff;border-color:#fff;color:#3b1d8f}
+footer{margin-top:80px;background:var(--card)}
+dialog{border-radius:24px;box-shadow:0 30px 80px rgba(2,6,23,.5)}
+dialog[open]{animation:pop .22s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.98)}}
+dialog::backdrop{backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.fld input,.fld select,.fld textarea{border-radius:12px}
+@media (prefers-reduced-motion:reduce){.hero::before,dialog[open]{animation:none}*{scroll-behavior:auto!important;transition:none!important}}
+.doc.wrap{max-width:780px;padding-top:56px}
+.doc h1{max-width:none;font-size:clamp(1.9rem,5vw,2.6rem);line-height:1.1}
+.doc h2{margin:44px 0 10px;font-size:1.25rem;letter-spacing:-.015em}
+.doc p,.doc li{max-width:68ch}
+.doc .meta{display:inline-block;margin:6px 0 18px;padding:3px 14px;border:1px solid var(--bd);border-radius:999px;background:var(--card);font-size:.82rem}
+.doc a{text-underline-offset:3px}
+footer .fl a{padding:4px 6px;border-radius:8px}
+</style>
 </head>
 <body>
 <nav>
@@ -120,7 +192,7 @@ footer p{font-size:.9rem}
 </nav>
 <main class="wrap doc">
 <h1 data-i18n="h1">Política de Privacidade</h1>
-<p class="meta" data-i18n="upd">Última atualização: 19/11/2026</p>
+<p class="meta"><span data-i18n="upd">Última atualização:</span> <span class="dt">01/12/2026</span></p>
 <p data-i18n="i1">Esta política explica que dados são tratados quando visitas gard3npt.github.io e como os podes controlar. O responsável sou eu, Hélder Jardim (@gard3npt). Podes contactar-me em <a href="mailto:jardimhelder@hotmail.com">jardimhelder@hotmail.com</a>.</p>
 <h2 data-i18n="h_a">1. Esta página inicial</h2>
 <p data-i18n="a1">Esta página não tem contas nem comentários, não mostra anúncios e não usa cookies. Não recolho dados pessoais através dela.</p>
@@ -150,7 +222,7 @@ footer p{font-size:.9rem}
 <script>
 document.getElementById('ano').textContent = new Date().getFullYear();
 (function(){
-  var EN = {"title": "Privacy Policy · gard3npt", "nav_sites": "Sites", "nav_about": "About", "nav_privacy": "Privacy", "nav_terms": "Terms", "nav_contact": "Contact", "f_home": "Home", "h1": "Privacy Policy", "upd": "Last updated: 19/11/2026", "i1": "This policy explains what data is handled when you visit gard3npt.github.io and how you can control it. The person responsible is me, Hélder Jardim (@gard3npt). You can reach me at <a href=\"mailto:jardimhelder@hotmail.com\">jardimhelder@hotmail.com</a>.", "h_a": "1. This home page", "a1": "This page has no accounts or comments, shows no ads and uses no cookies. I do not collect personal data through it.", "a2": "The page is hosted on GitHub Pages. Like any hosting service, GitHub may log technical data about the request, such as the IP address, in line with its own privacy policy.", "h_b": "2. Contact form", "b1": "The form stores nothing on the site. When you press Send, your e-mail app opens with the message filled in, and it is only sent if you choose to send it. If you write to me, I use your name (if you give it), your e-mail address and your message only to reply, and I keep them for as long as that is needed.", "h_c": "3. The other sites and advertising", "c1": "Each of the other sites has its own privacy policy, available on the site itself. Some show Google AdSense ads.", "c2": "Google and its partners use cookies to show ads, including based on your earlier visits to those and other sites. These ads are only loaded after you accept cookies; if you decline, that code is not loaded.", "c3": "You can manage or turn off personalised ads and learn more about how Google uses data:", "c4": "<a href=\"https://adssettings.google.com\" rel=\"noopener\">Google Ad Settings</a>", "c5": "<a href=\"https://policies.google.com/technologies/partner-sites\" rel=\"noopener\">How Google uses data from partner sites</a>", "c6": "<a href=\"https://www.youronlinechoices.eu\" rel=\"noopener\">Your Online Choices</a> (opt out of behavioural advertising in Europe)", "h_d": "4. External links", "d1": "The social networks and other sites this page links to have their own privacy policies, for which I am not responsible.", "h_e": "5. Your rights", "e1": "Under the General Data Protection Regulation (GDPR), you can ask for access to, correction of or deletion of your data, and ask to restrict or object to its processing. Just write to me at the e-mail above. You can also lodge a complaint with the supervisory authority in Portugal, the Comissão Nacional de Proteção de Dados (<a href=\"https://www.cnpd.pt\" rel=\"noopener\">cnpd.pt</a>).", "h_f": "6. Changes", "f1": "I may update this policy. The date of the last update is at the top of the page."};
+  var EN = {"title": "Privacy Policy · gard3npt", "nav_sites": "Sites", "nav_about": "About", "nav_privacy": "Privacy", "nav_terms": "Terms", "nav_contact": "Contact", "f_home": "Home", "h1": "Privacy Policy", "upd": "Last updated:", "i1": "This policy explains what data is handled when you visit gard3npt.github.io and how you can control it. The person responsible is me, Hélder Jardim (@gard3npt). You can reach me at <a href=\"mailto:jardimhelder@hotmail.com\">jardimhelder@hotmail.com</a>.", "h_a": "1. This home page", "a1": "This page has no accounts or comments, shows no ads and uses no cookies. I do not collect personal data through it.", "a2": "The page is hosted on GitHub Pages. Like any hosting service, GitHub may log technical data about the request, such as the IP address, in line with its own privacy policy.", "h_b": "2. Contact form", "b1": "The form stores nothing on the site. When you press Send, your e-mail app opens with the message filled in, and it is only sent if you choose to send it. If you write to me, I use your name (if you give it), your e-mail address and your message only to reply, and I keep them for as long as that is needed.", "h_c": "3. The other sites and advertising", "c1": "Each of the other sites has its own privacy policy, available on the site itself. Some show Google AdSense ads.", "c2": "Google and its partners use cookies to show ads, including based on your earlier visits to those and other sites. These ads are only loaded after you accept cookies; if you decline, that code is not loaded.", "c3": "You can manage or turn off personalised ads and learn more about how Google uses data:", "c4": "<a href=\"https://adssettings.google.com\" rel=\"noopener\">Google Ad Settings</a>", "c5": "<a href=\"https://policies.google.com/technologies/partner-sites\" rel=\"noopener\">How Google uses data from partner sites</a>", "c6": "<a href=\"https://www.youronlinechoices.eu\" rel=\"noopener\">Your Online Choices</a> (opt out of behavioural advertising in Europe)", "h_d": "4. External links", "d1": "The social networks and other sites this page links to have their own privacy policies, for which I am not responsible.", "h_e": "5. Your rights", "e1": "Under the General Data Protection Regulation (GDPR), you can ask for access to, correction of or deletion of your data, and ask to restrict or object to its processing. Just write to me at the e-mail above. You can also lodge a complaint with the supervisory authority in Portugal, the Comissão Nacional de Proteção de Dados (<a href=\"https://www.cnpd.pt\" rel=\"noopener\">cnpd.pt</a>).", "h_f": "6. Changes", "f1": "I may update this policy. The date of the last update is at the top of the page."};
   var PT_TITLE = document.title;
   var els = document.querySelectorAll('[data-i18n]');
   els.forEach(function(e){ e._pt = e.innerHTML; });
@@ -166,6 +238,15 @@ document.getElementById('ano').textContent = new Date().getFullYear();
   }
   btns.forEach(function(b){ b.addEventListener('click', function(){ set(b.getAttribute('data-l')); }); });
   set(/^pt/i.test(navigator.language || 'pt') ? 'pt' : 'en');
+})();
+</script>
+<script>
+(function(){
+  var d=new Date(document.lastModified);
+  if(isNaN(d))return;
+  var p=function(n){return(n<10?'0':'')+n;};
+  var t=p(d.getDate())+'/'+p(d.getMonth()+1)+'/'+d.getFullYear();
+  document.querySelectorAll('.dt').forEach(function(e){e.textContent=t;});
 })();
 </script>
 </body>

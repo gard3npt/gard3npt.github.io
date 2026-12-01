@@ -11,7 +11,12 @@
 <meta property="og:title" content="gard3npt · Sites">
 <meta property="og:description" content="AGAJOTA, Simulador de Juros, Calculadora de Juros, Caricas Metálicas e SC Lab.">
 <meta property="og:url" content="https://gard3npt.github.io/">
-<meta property="og:image" content="https://gard3npt.github.io/agajota/icons/favicon2.png">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://gard3npt.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AGAJOTA · Hélder Jardim @gard3npt">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--bg:#f8fafc;--card:#fff;--tx:#0f172a;--mut:#475569;--bd:#e2e8f0;--ac:#2563eb;--hero:linear-gradient(135deg,#dbeafe,#ede9fe)}
 @media (prefers-color-scheme:dark){:root{--bg:#0b1120;--card:#111a2e;--tx:#f1f5f9;--mut:#94a3b8;--bd:#1e293b;--ac:#60a5fa;--hero:linear-gradient(135deg,#172554,#2e1065)}}
@@ -104,6 +109,71 @@ footer p{font-size:.9rem}
 .aga{touch-action:manipulation;cursor:inherit;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
 .upd{position:absolute;left:50%;bottom:calc(100% + 10px);transform:translateX(-50%);padding:3px 14px;border:1px solid var(--bd);border-radius:999px;background:var(--card);font-size:.8rem;line-height:1.4;white-space:nowrap;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
 .upd.on{opacity:1;visibility:visible}
+
+/* ---- Visual moderno ---- */
+:root{--bg:#f6f7fb;--bd:#e2e6f0;--ac:#4f46e5;--mut:#52607a;--g:linear-gradient(135deg,#3b82f6,#8b5cf6,#ec4899);--sh:0 1px 2px rgba(15,23,42,.05),0 10px 30px rgba(15,23,42,.07)}
+@media (prefers-color-scheme:dark){:root{--bg:#070b17;--card:#0e1528;--tx:#eef1fa;--mut:#9aa6c4;--bd:#1d2745;--ac:#93a5ff;--sh:0 1px 2px rgba(0,0,0,.3),0 12px 32px rgba(0,0,0,.4)}}
+body{-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px}
+nav{background:color-mix(in srgb,var(--bg) 80%,transparent);-webkit-backdrop-filter:saturate(1.5) blur(14px);backdrop-filter:saturate(1.5) blur(14px);border-bottom-color:color-mix(in srgb,var(--bd) 70%,transparent)}
+nav .wrap{height:66px}
+nav .links{gap:4px}
+nav .links a{padding:6px 13px;border-radius:999px;font-weight:500;transition:background .15s,color .15s}
+nav .links a:hover{background:color-mix(in srgb,var(--ac) 12%,transparent)}
+.hero{position:relative;overflow:hidden;background:var(--bg);border-bottom:0}
+.hero::before{content:"";position:absolute;inset:-20% -10% -10%;background:radial-gradient(38% 55% at 14% 25%,rgba(59,130,246,.42),transparent 70%),radial-gradient(34% 50% at 88% 12%,rgba(236,72,153,.30),transparent 70%),radial-gradient(42% 55% at 62% 95%,rgba(139,92,246,.38),transparent 70%);filter:blur(30px);opacity:.75;animation:aur 22s ease-in-out infinite alternate}
+@keyframes aur{to{transform:translate3d(-3%,4%,0) scale(1.08)}}
+.hero .wrap{position:relative;padding:92px 20px 84px}
+h1{max-width:15ch;margin:0 0 20px;font-size:clamp(2.4rem,6.5vw,4.4rem);line-height:1.04;letter-spacing:-.035em;font-weight:800;text-wrap:balance}
+.hero p{max-width:540px;font-size:1.15rem}
+.hbtns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.ghost{display:inline-block;padding:13px 28px;border:1px solid var(--bd);border-radius:999px;background:var(--card);color:var(--tx);font-weight:600;text-decoration:none;transition:border-color .15s,transform .15s}
+.ghost:hover{border-color:var(--ac);transform:translateY(-2px)}
+h2{margin:72px 0 22px;font-size:1.7rem;letter-spacing:-.02em}
+#sites{margin-top:56px}
+.grid{gap:16px}
+.card{position:relative;overflow:hidden;isolation:isolate;gap:8px;padding:24px;border-radius:22px;box-shadow:var(--sh)}
+.card::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .25s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--ac) 20%,transparent),transparent 65%)}
+.card:hover::before,.card:focus-visible::before{opacity:1}
+.card:hover,.card:focus-visible{transform:translateY(-3px)}
+.card .top{gap:14px;margin-bottom:6px}
+.card img{width:48px;height:48px;padding:7px;border-radius:14px;background:var(--bg);border:1px solid var(--bd)}
+.card b{font-size:1.2rem;letter-spacing:-.01em}
+.card span{line-height:1.55}
+.card em{display:flex;align-items:center;gap:8px;padding-top:14px}
+.card em span{color:inherit;font-size:inherit}
+.card em svg{transition:transform .2s}
+.card:hover em svg{transform:translateX(4px)}
+.tag{margin-left:6px;padding:2px 10px;border-radius:999px;background:color-mix(in srgb,var(--ac) 14%,transparent);color:var(--ac);font-size:.72rem;font-weight:700;vertical-align:middle}
+.card.feat{grid-column:1/-1;padding:32px;border:1.5px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,var(--g) border-box}
+.card.feat:hover{border-color:transparent}
+.card.feat img{width:58px;height:58px}
+.card.feat b{font-size:1.55rem}
+.card.feat>span{max-width:62ch;font-size:1.02rem}
+.cols{display:grid;gap:16px}
+@media(min-width:760px){.cols{grid-template-columns:1fr 1fr}.cols.c3{grid-template-columns:repeat(3,1fr)}.box.wide{grid-column:1/-1}}
+.box{margin:0;padding:24px;border-radius:20px;box-shadow:var(--sh)}
+.box h3{margin-bottom:8px;font-size:1.05rem}
+main>p{margin-top:22px}
+.cta{margin-top:80px}
+.ctabox{position:relative;overflow:hidden;padding:64px 28px 36px;border:0;border-radius:28px;background:linear-gradient(135deg,#1e3a8a,#5b21b6 55%,#9d174d);color:#fff}
+.ctabox::before{content:"";position:absolute;inset:auto -10% -70% 35%;height:100%;background:radial-gradient(closest-side,rgba(236,72,153,.45),transparent);pointer-events:none}
+.ctabox>*{position:relative}
+@media(min-width:860px){.cta h2{white-space:normal}}
+.cta h2{color:#fff;font-size:clamp(1.6rem,3.5vw,2.3rem);letter-spacing:-.025em}
+.cta p{color:rgba(255,255,255,.82)}
+.cta p a{color:#fff}
+.ctabox .mail{background:#fff;color:#3b1d8f;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.cta .redes{border-top-color:rgba(255,255,255,.25)}
+.cta .redes a{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);color:#fff}
+.cta .redes a:hover{background:#fff;border-color:#fff;color:#3b1d8f}
+footer{margin-top:80px;background:var(--card)}
+dialog{border-radius:24px;box-shadow:0 30px 80px rgba(2,6,23,.5)}
+dialog[open]{animation:pop .22s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.98)}}
+dialog::backdrop{backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.fld input,.fld select,.fld textarea{border-radius:12px}
+@media (prefers-reduced-motion:reduce){.hero::before,dialog[open]{animation:none}*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -126,51 +196,56 @@ footer p{font-size:.9rem}
   <div class="wrap">
     <h1 data-i18n="h1">Sites, ferramentas e projetos</h1>
     <p data-i18n="hero_p">Esta é a página inicial de todos os meus projetos: vídeos, uma calculadora financeira gratuita, uma coleção de caricas e uma área de experiências. Escolhe um e entra.</p>
+    <div class="hbtns"><a class="mail" href="#sites" data-i18n="hero_btn">Ver os sites</a><a class="ghost" href="#contacto" data-i18n="nav_contact">Contacto</a></div>
   </div>
 </header>
 
 <main class="wrap">
   <h2 id="sites" data-i18n="h_sites">Os meus sites</h2>
   <div class="grid">
-    <a class="card" href="https://gard3npt.github.io/agajota/">
+    <a class="card feat" href="https://gard3npt.github.io/agajota/">
       <div class="top"><img src="https://gard3npt.github.io/agajota/icons/favicon2.png" alt="" width="32" height="32" loading="lazy" onerror="this.style.display='none'"><b>AGAJOTA</b></div>
       <span data-i18n="c1">O meu site principal. Reúne os meus vídeos do YouTube, as ligações úteis e todas as minhas redes sociais num só sítio.</span>
-      <em data-i18n="open">Abrir →</em>
+      <em><span data-i18n="open">Abrir</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></em>
     </a>
     <a class="card" href="https://gard3npt.github.io/simuladorjuros/">
       <div class="top"><img src="https://gard3npt.github.io/simuladorjuros/icons/favicon.png" alt="" width="32" height="32" loading="lazy" onerror="this.style.display='none'"><b>Simulador de Juros</b></div>
       <span data-i18n="c2">Calculadora financeira rápida e intuitiva, para simular a TANB e os juros compostos de uma poupança ou de um depósito.</span>
-      <em data-i18n="open">Abrir →</em>
+      <em><span data-i18n="open">Abrir</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></em>
     </a>
     <a class="card" href="https://gard3npt.github.io/calculadorajuros/">
-      <div class="top"><img src="https://gard3npt.github.io/calculadorajuros/icons/favicon-64.png" alt="" width="32" height="32" loading="lazy" onerror="this.style.display='none'"><b>Calculadora de Juros (Mobile)</b></div>
+      <div class="top"><img src="https://gard3npt.github.io/calculadorajuros/icons/favicon-64.png" alt="" width="32" height="32" loading="lazy" onerror="this.style.display='none'"><b>Calculadora de Juros <small class="tag">Mobile</small></b></div>
       <span data-i18n="c5">Versão pensada para o telemóvel, com números grandes: escolhe TANB ou juros compostos, o prazo e vê logo o resultado. Pode ser instalada no telemóvel como uma aplicação.</span>
-      <em data-i18n="open">Abrir →</em>
+      <em><span data-i18n="open">Abrir</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></em>
     </a>
     <a class="card" href="https://gard3npt.github.io/caricas_metalicas/">
       <div class="top"><img src="https://gard3npt.github.io/caricas_metalicas/icons/favicon.png" alt="" width="32" height="32" loading="lazy" onerror="this.style.display='none'"><b>Caricas Metálicas</b></div>
       <span data-i18n="c3">Catálogo e exposição digital da minha coleção de caricas, com galeria de fotografias para ver e comparar.</span>
-      <em data-i18n="open">Abrir →</em>
+      <em><span data-i18n="open">Abrir</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></em>
     </a>
     <a class="card" href="https://gard3npt.github.io/sc/">
       <div class="top"><img src="https://gard3npt.github.io/sc/icons/favicon.png" alt="" width="32" height="32" loading="lazy" onerror="this.style.display='none'"><b>SC Lab</b></div>
       <span data-i18n="c4">Área experimental, onde testo ideias novas. Pode ser instalada no telemóvel como uma aplicação.</span>
-      <em data-i18n="open">Abrir →</em>
+      <em><span data-i18n="open">Abrir</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></em>
     </a>
   </div>
 
   <h2 id="sobre" data-i18n="h_about">Sobre este espaço</h2>
+  <div class="cols">
   <div class="box"><h3 data-i18n="ab_h1">Quem está por trás</h3><p data-i18n="ab_p1">Sou o Hélder Jardim, também conhecido por <b>@gard3npt</b>, e sou o autor de todos os sites desta página.</p></div>
   <div class="box"><h3 data-i18n="ab_h2">O nome AGAJOTA</h3><p data-i18n="ab_p2">AGAJOTA é a leitura por extenso das minhas iniciais, H e J (agá e jota). Não é uma empresa: é apenas o nome que dou aos meus projetos pessoais.</p></div>
-  <div class="box">
+  <div class="box wide">
     <p data-i18n="about1">Todos os sites são gratuitos e feitos por mim. Cada um vive no seu próprio endereço e pode ser usado sem criar conta.</p>
     <p data-i18n="about2">Alguns mostram anúncios, que ajudam a pagar o tempo e o esforço dedicados aos projetos. Os anúncios só aparecem depois de aceitares os cookies.</p>
   </div>
+  </div>
 
   <h2 id="privacidade" data-i18n="h_privacy">Política de Privacidade</h2>
+  <div class="cols c3">
   <div class="box"><h3 data-i18n="p1h">Esta página</h3><p data-i18n="p1">Esta página inicial não tem contas nem comentários, não mostra anúncios e não usa cookies. Não recolhe dados pessoais. O formulário de Contacto e Suporte não guarda nada: ao carregares em Enviar, abre-se a tua aplicação de e-mail com a mensagem pronta, e uso o teu endereço apenas para te responder.</p></div>
   <div class="box"><h3 data-i18n="p2h">Os outros sites</h3><p data-i18n="p2">Cada site tem a sua própria política de privacidade, disponível no próprio site. Alguns mostram anúncios do Google AdSense, que só são carregados depois de aceitares os cookies. Se recusares, esse código não é carregado.</p></div>
   <div class="box"><h3 data-i18n="p3h">Ligações externas</h3><p data-i18n="p3">As redes sociais e os outros sites para onde esta página aponta têm as suas próprias políticas de privacidade.</p></div>
+  </div>
   <p data-i18n="p_more"><a href="privacidade.html">Ler a política de privacidade completa →</a></p>
 </main>
 
@@ -178,7 +253,7 @@ footer p{font-size:.9rem}
   <div class="wrap">
    <div class="ctabox">
     <h2 data-i18n="cta_h">Tens uma pergunta, uma sugestão ou encontraste um erro?</h2>
-    <p data-i18n="cta_p">Escreve-me pelo botão ou para <a href="mailto:jardimhelder@hotmail.com">jardimhelder@hotmail.com</a>. Respondo assim que puder.</p>
+    <p data-i18n="cta_p">Escreve-me pelo botão abaixo ou para <a href="mailto:jardimhelder@hotmail.com">jardimhelder@hotmail.com</a>. Respondo assim que puder.</p>
     <button type="button" class="mail open-contact"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 8 8 5.5L20 8"/></svg><span data-i18n="cta_btn">Escrever mensagem</span></button>
     <p class="redes"><span data-i18n="also">Também me encontras em:</span>
       <a href="https://www.youtube.com/channel/UCw9HiRvBcB8TPzNMtGhWchA" rel="noopener">YouTube</a>
@@ -217,7 +292,7 @@ footer p{font-size:.9rem}
         </ul>
       </div>
     </div>
-    <div class="copy"><div class="upd" id="updInfo" role="status"><span data-i18n="upd">Última atualização:</span> 21/11/2026</div>© <span id="ano">2026</span> <span class="aga" id="agaBtn">AGAJOTA</span></div>
+    <div class="copy"><div class="upd" id="updInfo" role="status"><span data-i18n="upd">Última atualização:</span> <span class="dt">01/12/2026</span></div>© <span id="ano">2026</span> <span class="aga" id="agaBtn">AGAJOTA</span></div>
   </div>
 </footer>
 
@@ -280,7 +355,7 @@ document.getElementById('ano').textContent = new Date().getFullYear();
     c5:'A version designed for the phone, with big numbers: pick TANB or compound interest, the term and see the result right away. It can be installed on your phone like an app.',
     c3:'Catalogue and digital exhibition of my bottle cap collection, with a photo gallery to browse and compare.',
     c4:'An experimental area where I test new ideas. It can be installed on your phone like an app.',
-    open:'Open →',
+    open:'Open',hero_btn:'See the sites',
     h_about:'About this space',
     about1:'All the sites are free and made by me. Each one lives at its own address and can be used without creating an account.',
     about2:'Some of them show ads, which help pay for the time and effort I put into the projects. Ads only appear after you accept cookies.',
@@ -292,7 +367,7 @@ document.getElementById('ano').textContent = new Date().getFullYear();
     p3h:'External links',
     p3:'The social networks and other sites this page links to have their own privacy policies.',
     cta_h:'Got a question, a suggestion or found a mistake?',
-    cta_p:'Write to me with the button or at <a href="mailto:jardimhelder@hotmail.com">jardimhelder@hotmail.com</a>. I will reply as soon as I can.',
+    cta_p:'Write to me with the button below or at <a href="mailto:jardimhelder@hotmail.com">jardimhelder@hotmail.com</a>. I will reply as soon as I can.',
     cta_btn:'Write a message',
     d_title:'Contact & Support',
     d_intro:'Write your message here. When you press Send, your e-mail app opens with the recipient, subject and message already filled in. If you want to send an image, attach it in that e-mail.',
@@ -368,6 +443,24 @@ document.getElementById('ano').textContent = new Date().getFullYear();
     clearTimeout(t);
     t = setTimeout(function(){ u.classList.remove('on'); }, 2500);
   });
+})();
+</script>
+<script>
+document.querySelectorAll('.card').forEach(function(c){
+  c.addEventListener('pointermove',function(e){
+    var r=c.getBoundingClientRect();
+    c.style.setProperty('--mx',(e.clientX-r.left)+'px');
+    c.style.setProperty('--my',(e.clientY-r.top)+'px');
+  });
+});
+</script>
+<script>
+(function(){
+  var d=new Date(document.lastModified);
+  if(isNaN(d))return;
+  var p=function(n){return(n<10?'0':'')+n;};
+  var t=p(d.getDate())+'/'+p(d.getMonth()+1)+'/'+d.getFullYear();
+  document.querySelectorAll('.dt').forEach(function(e){e.textContent=t;});
 })();
 </script>
 </body>
